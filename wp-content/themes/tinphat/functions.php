@@ -21,3 +21,4 @@ require_once TINPHAT_DIR . '/inc/posttype/register.php';
 require_once TINPHAT_DIR . '/inc/permalinks.php';
 require_once TINPHAT_DIR . '/inc/seo.php';
 require_once TINPHAT_DIR . '/inc/builder/register.php';
+require_once TINPHAT_DIR . '/inc/quote-lookup.php';
